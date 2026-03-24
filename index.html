@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Headings Assignment</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f4f5f7; 
+        }
+
+        .container {
+            background-color: white;
+            padding: 40px;
+            width: 600px;
+            box-shadow: 0px 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: 3rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+            text-decoration: overline;
+            text-shadow: 3px 3px 0px #ffcccc;
+        }
+
+        h2 {
+            font-family: "Times New Roman", Times, serif;
+            font-style: italic;
+            font-size: 2rem;
+            /* 內層：上左黃色，下右綠色 */
+            border-style: solid;
+            border-width: 2px;
+            border-color: yellow green green yellow;
+            /* 外層：黑色邊框 */
+            outline: 1px solid black;
+            padding: 5px 10px;
+            margin-bottom: 50px;
+        }
+
+        h3 {
+            font-family: "Times New Roman", Times, serif;
+            font-size: 1.5rem;
+            text-align: right;
+            text-decoration: underline;
+            /* 讓底線自動避開英文字母下半部 (如 g) */
+            text-decoration-skip-ink: auto;
+            margin-bottom: 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>This is heading 1</h1>
+        <h2>This is heading 2</h2>
+        <h3>This is heading 3</h3>
+    </div>
+
+</body>
+</html>
